@@ -1,0 +1,8 @@
+/node_modules/
+/build/
+/coverage/
+/.io/
+/.env.local
+/.env.*.local
+npm-debug.log*
+__pycache__/

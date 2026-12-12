@@ -1,0 +1,27 @@
+.footer {
+  padding: 40px var(--gutter);
+  background: var(--surface-muted);
+  color: var(--secondary);
+  border-top: 1px solid var(--divider);
+  text-align: center;
+}
+
+.footer-text {
+  display: grid;
+  gap: 5px;
+  font-size: 0.9375rem;
+}
+
+.copyright {
+  color: var(--heading);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.tagline {
+  font-style: italic;
+}
+
+.version {
+  font-size: 0.8125rem;
+}

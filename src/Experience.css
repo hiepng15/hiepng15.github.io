@@ -1,0 +1,25 @@
+.job-role {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 600;
+}
+
+.company-title {
+  color: var(--accent);
+  line-height: 1.45;
+}
+
+.range {
+  color: var(--secondary);
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.job-desc {
+  max-width: 72ch;
+  margin-top: 1.5rem;
+}
+
+.job-desc p + p {
+  margin-top: 1em;
+}
