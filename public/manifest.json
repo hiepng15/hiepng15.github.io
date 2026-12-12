@@ -1,0 +1,15 @@
+{
+  "short_name": "Hiep Nguyen",
+  "name": "Huy Hiep Nguyen",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}

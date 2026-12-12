@@ -1,0 +1,41 @@
+{
+  "device": "NVIDIA Tesla T4",
+  "limitSeconds": 1800,
+  "datasets": [
+    {
+      "name": "Chesseract",
+      "accuracy": 0.5799,
+      "runtime": 893.3427139589999
+    },
+    {
+      "name": "MultNIST",
+      "accuracy": 0.9585,
+      "runtime": 1667.1821522339997
+    },
+    {
+      "name": "Language",
+      "accuracy": 0.879,
+      "runtime": 1620.4351739470003
+    },
+    {
+      "name": "AddNIST",
+      "accuracy": 0.9233,
+      "runtime": 1754.5348567359997
+    },
+    {
+      "name": "Voxel",
+      "accuracy": 0.7972,
+      "runtime": 1675.5938566910008
+    },
+    {
+      "name": "Gutenberg",
+      "accuracy": 0.4207,
+      "runtime": 1371.4262156110017
+    },
+    {
+      "name": "GameOfLife",
+      "accuracy": 0.9997,
+      "runtime": 1138.1679799590001
+    }
+  ]
+}

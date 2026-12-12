@@ -1,0 +1,39 @@
+#hero {
+  min-height: clamp(520px, 74svh, 800px);
+  padding-top: calc(var(--section-space) + 56px);
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+}
+
+.hero-content .intro {
+  color: var(--accent);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 500;
+}
+
+.hero-content h1 {
+  margin: 0.14em 0;
+  font-size: clamp(2rem, min(10vw, 1.5rem + 5vw), 5.25rem);
+  font-weight: 700;
+  letter-spacing: -0.048em;
+  line-height: 1.07;
+}
+
+.hero-content h2 {
+  color: var(--secondary);
+  font-size: clamp(1.4rem, 0.8rem + 2.2vw, 2.75rem);
+  font-weight: 600;
+}
+
+.hero-content p:not(.intro) {
+  max-width: 56ch;
+  margin: 24px 0 30px;
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+}
+
+@media (max-width: 600px) {
+  .hero-content h2 {
+    margin-top: 12px;
+  }
+}

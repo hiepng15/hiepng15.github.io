@@ -1,0 +1,37 @@
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(32px, 6vw, 84px);
+}
+
+.about-text {
+  max-width: 64ch;
+}
+
+.about-text p + p {
+  margin-top: 1em;
+}
+
+.about-image {
+  flex: none;
+  width: min(36%, 280px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-text {
+    max-width: none;
+  }
+
+  .about-image {
+    width: min(100%, 280px);
+  }
+}
